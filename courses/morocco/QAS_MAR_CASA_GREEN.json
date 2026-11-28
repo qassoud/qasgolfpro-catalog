@@ -11,9 +11,9 @@
     "totalPar": 72,
     "latitude": null,
     "longitude": null,
-    "dataSource": "CSV généré par QasGolfPro Course Generator",
-    "dataVersion": 1,
-    "isVerified": false,
+    "dataSource": "FRMG — captures du calculateur de handicap CGG : CASA GREEN (18), 28/11/2026",
+    "dataVersion": 2,
+    "isVerified": true,
     "holes": [
       {
         "uuid": "HOLE_QAS_MAR_CASA_GREEN_01",
@@ -148,8 +148,22 @@
         "code": "QAS_MAR_CASA_GREEN_BLACK",
         "type": "BLACK",
         "displayName": "Noir",
-        "courseRating": null,
-        "slope": null,
+        "courseRating": 74.5,
+        "slope": 142,
+        "ratings": [
+          {
+            "playerCategory": "MEN",
+            "courseRating": 74.5,
+            "slopeRating": 142,
+            "ratingPar": 72
+          },
+          {
+            "playerCategory": "WOMEN",
+            "courseRating": 74.5,
+            "slopeRating": 142,
+            "ratingPar": 72
+          }
+        ],
         "totalYards": 7146,
         "totalMeters": 6533,
         "distances": [
@@ -250,8 +264,22 @@
         "code": "QAS_MAR_CASA_GREEN_WHITE",
         "type": "WHITE",
         "displayName": "Blanc",
-        "courseRating": null,
-        "slope": null,
+        "courseRating": 71,
+        "slope": 137,
+        "ratings": [
+          {
+            "playerCategory": "MEN",
+            "courseRating": 71,
+            "slopeRating": 137,
+            "ratingPar": 72
+          },
+          {
+            "playerCategory": "WOMEN",
+            "courseRating": 71,
+            "slopeRating": 137,
+            "ratingPar": 72
+          }
+        ],
         "totalYards": 6632,
         "totalMeters": 6065,
         "distances": [
@@ -352,8 +380,22 @@
         "code": "QAS_MAR_CASA_GREEN_YELLOW",
         "type": "YELLOW",
         "displayName": "Jaune",
-        "courseRating": null,
-        "slope": null,
+        "courseRating": 69.5,
+        "slope": 129,
+        "ratings": [
+          {
+            "playerCategory": "MEN",
+            "courseRating": 69.5,
+            "slopeRating": 129,
+            "ratingPar": 72
+          },
+          {
+            "playerCategory": "WOMEN",
+            "courseRating": 69.5,
+            "slopeRating": 129,
+            "ratingPar": 72
+          }
+        ],
         "totalYards": 6242,
         "totalMeters": 5707,
         "distances": [
@@ -454,8 +496,22 @@
         "code": "QAS_MAR_CASA_GREEN_BLUE",
         "type": "BLUE",
         "displayName": "Bleu",
-        "courseRating": null,
-        "slope": null,
+        "courseRating": 68.5,
+        "slope": 121,
+        "ratings": [
+          {
+            "playerCategory": "MEN",
+            "courseRating": 68.5,
+            "slopeRating": 121,
+            "ratingPar": 72
+          },
+          {
+            "playerCategory": "WOMEN",
+            "courseRating": 73,
+            "slopeRating": 121,
+            "ratingPar": 72
+          }
+        ],
         "totalYards": 5941,
         "totalMeters": 5433,
         "distances": [
@@ -556,8 +612,22 @@
         "code": "QAS_MAR_CASA_GREEN_RED",
         "type": "RED",
         "displayName": "Rouge",
-        "courseRating": null,
-        "slope": null,
+        "courseRating": 69.5,
+        "slope": 117,
+        "ratings": [
+          {
+            "playerCategory": "MEN",
+            "courseRating": 69.5,
+            "slopeRating": 117,
+            "ratingPar": 72
+          },
+          {
+            "playerCategory": "WOMEN",
+            "courseRating": 69.5,
+            "slopeRating": 117,
+            "ratingPar": 72
+          }
+        ],
         "totalYards": 5284,
         "totalMeters": 4831,
         "distances": [
