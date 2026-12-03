@@ -1,1 +1,724 @@
+{
+  "formatVersion": 1,
+  "provider": "QasGolfPro",
+  "course": {
+    "uuid": "COURSE_QAS_BHS_ALBANY_GOLF_CLUB",
+    "code": "QAS_BHS_ALBANY_GOLF_CLUB",
+    "name": "Albany Golf Club",
+    "city": "Nassau",
+    "countryCode": "BHS",
+    "numberOfHoles": 18,
+    "totalPar": 72,
+    "latitude": null,
+    "longitude": null,
+    "dataSource": "Carte de score Albany fournie par Ahmed le 2026-12-03 (pars, index de coups et distances en yards). Course Rating et Slope du fichier issus de GolfCore : https://www.golfcore.org/courses/albany-golf-beach-resort/",
+    "dataVersion": 2,
+    "isVerified": false,
+    "holes": [
+      {
+        "uuid": "HOLE_QAS_BHS_ALBANY_GOLF_CLUB_01",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_01",
+        "number": 1,
+        "par": 4,
+        "strokeIndex": 5
+      },
+      {
+        "uuid": "HOLE_QAS_BHS_ALBANY_GOLF_CLUB_02",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_02",
+        "number": 2,
+        "par": 3,
+        "strokeIndex": 7
+      },
+      {
+        "uuid": "HOLE_QAS_BHS_ALBANY_GOLF_CLUB_03",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_03",
+        "number": 3,
+        "par": 5,
+        "strokeIndex": 15
+      },
+      {
+        "uuid": "HOLE_QAS_BHS_ALBANY_GOLF_CLUB_04",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_04",
+        "number": 4,
+        "par": 4,
+        "strokeIndex": 1
+      },
+      {
+        "uuid": "HOLE_QAS_BHS_ALBANY_GOLF_CLUB_05",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_05",
+        "number": 5,
+        "par": 3,
+        "strokeIndex": 13
+      },
+      {
+        "uuid": "HOLE_QAS_BHS_ALBANY_GOLF_CLUB_06",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_06",
+        "number": 6,
+        "par": 5,
+        "strokeIndex": 11
+      },
+      {
+        "uuid": "HOLE_QAS_BHS_ALBANY_GOLF_CLUB_07",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_07",
+        "number": 7,
+        "par": 4,
+        "strokeIndex": 17
+      },
+      {
+        "uuid": "HOLE_QAS_BHS_ALBANY_GOLF_CLUB_08",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_08",
+        "number": 8,
+        "par": 3,
+        "strokeIndex": 9
+      },
+      {
+        "uuid": "HOLE_QAS_BHS_ALBANY_GOLF_CLUB_09",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_09",
+        "number": 9,
+        "par": 5,
+        "strokeIndex": 3
+      },
+      {
+        "uuid": "HOLE_QAS_BHS_ALBANY_GOLF_CLUB_10",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_10",
+        "number": 10,
+        "par": 4,
+        "strokeIndex": 10
+      },
+      {
+        "uuid": "HOLE_QAS_BHS_ALBANY_GOLF_CLUB_11",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_11",
+        "number": 11,
+        "par": 5,
+        "strokeIndex": 12
+      },
+      {
+        "uuid": "HOLE_QAS_BHS_ALBANY_GOLF_CLUB_12",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_12",
+        "number": 12,
+        "par": 3,
+        "strokeIndex": 8
+      },
+      {
+        "uuid": "HOLE_QAS_BHS_ALBANY_GOLF_CLUB_13",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_13",
+        "number": 13,
+        "par": 4,
+        "strokeIndex": 4
+      },
+      {
+        "uuid": "HOLE_QAS_BHS_ALBANY_GOLF_CLUB_14",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_14",
+        "number": 14,
+        "par": 4,
+        "strokeIndex": 18
+      },
+      {
+        "uuid": "HOLE_QAS_BHS_ALBANY_GOLF_CLUB_15",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_15",
+        "number": 15,
+        "par": 5,
+        "strokeIndex": 16
+      },
+      {
+        "uuid": "HOLE_QAS_BHS_ALBANY_GOLF_CLUB_16",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_16",
+        "number": 16,
+        "par": 4,
+        "strokeIndex": 2
+      },
+      {
+        "uuid": "HOLE_QAS_BHS_ALBANY_GOLF_CLUB_17",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_17",
+        "number": 17,
+        "par": 3,
+        "strokeIndex": 14
+      },
+      {
+        "uuid": "HOLE_QAS_BHS_ALBANY_GOLF_CLUB_18",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_18",
+        "number": 18,
+        "par": 4,
+        "strokeIndex": 6
+      }
+    ],
+    "tees": [
+      {
+        "uuid": "TEE_QAS_BHS_ALBANY_GOLF_CLUB_BLACK",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_BLACK",
+        "type": "BLACK",
+        "displayName": "Noir",
+        "courseRating": 76.5,
+        "slope": 142,
+        "ratings": [
+          {
+            "playerCategory": "MEN",
+            "courseRating": 76.5,
+            "slopeRating": 142,
+            "ratingPar": 72
+          }
+        ],
+        "totalYards": 7379,
+        "totalMeters": 6747,
+        "distances": [
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_01",
+            "yards": 451,
+            "meters": 412
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_02",
+            "yards": 187,
+            "meters": 171
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_03",
+            "yards": 572,
+            "meters": 523
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_04",
+            "yards": 489,
+            "meters": 447
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_05",
+            "yards": 180,
+            "meters": 165
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_06",
+            "yards": 595,
+            "meters": 544
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_07",
+            "yards": 338,
+            "meters": 309
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_08",
+            "yards": 216,
+            "meters": 198
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_09",
+            "yards": 603,
+            "meters": 551
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_10",
+            "yards": 434,
+            "meters": 397
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_11",
+            "yards": 589,
+            "meters": 539
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_12",
+            "yards": 202,
+            "meters": 185
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_13",
+            "yards": 504,
+            "meters": 461
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_14",
+            "yards": 332,
+            "meters": 304
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_15",
+            "yards": 548,
+            "meters": 501
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_16",
+            "yards": 485,
+            "meters": 443
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_17",
+            "yards": 184,
+            "meters": 168
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_18",
+            "yards": 470,
+            "meters": 430
+          }
+        ]
+      },
+      {
+        "uuid": "TEE_QAS_BHS_ALBANY_GOLF_CLUB_PURPLE",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_PURPLE",
+        "type": "PURPLE",
+        "displayName": "Violet",
+        "courseRating": 74.3,
+        "slope": 134,
+        "ratings": [
+          {
+            "playerCategory": "MEN",
+            "courseRating": 74.3,
+            "slopeRating": 134,
+            "ratingPar": 72
+          },
+          {
+            "playerCategory": "WOMEN",
+            "courseRating": 78.7,
+            "slopeRating": 140,
+            "ratingPar": 72
+          }
+        ],
+        "totalYards": 6909,
+        "totalMeters": 6318,
+        "distances": [
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_01",
+            "yards": 423,
+            "meters": 387
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_02",
+            "yards": 168,
+            "meters": 154
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_03",
+            "yards": 535,
+            "meters": 489
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_04",
+            "yards": 473,
+            "meters": 433
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_05",
+            "yards": 170,
+            "meters": 155
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_06",
+            "yards": 573,
+            "meters": 524
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_07",
+            "yards": 318,
+            "meters": 291
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_08",
+            "yards": 204,
+            "meters": 187
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_09",
+            "yards": 565,
+            "meters": 517
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_10",
+            "yards": 417,
+            "meters": 381
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_11",
+            "yards": 560,
+            "meters": 512
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_12",
+            "yards": 187,
+            "meters": 171
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_13",
+            "yards": 466,
+            "meters": 426
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_14",
+            "yards": 306,
+            "meters": 280
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_15",
+            "yards": 509,
+            "meters": 465
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_16",
+            "yards": 432,
+            "meters": 395
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_17",
+            "yards": 163,
+            "meters": 149
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_18",
+            "yards": 440,
+            "meters": 402
+          }
+        ]
+      },
+      {
+        "uuid": "TEE_QAS_BHS_ALBANY_GOLF_CLUB_ORANGE",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_ORANGE",
+        "type": "ORANGE",
+        "displayName": "Orange",
+        "courseRating": 72.1,
+        "slope": 132,
+        "ratings": [
+          {
+            "playerCategory": "MEN",
+            "courseRating": 72.1,
+            "slopeRating": 132,
+            "ratingPar": 72
+          },
+          {
+            "playerCategory": "WOMEN",
+            "courseRating": 76.4,
+            "slopeRating": 135,
+            "ratingPar": 72
+          }
+        ],
+        "totalYards": 6493,
+        "totalMeters": 5937,
+        "distances": [
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_01",
+            "yards": 388,
+            "meters": 355
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_02",
+            "yards": 155,
+            "meters": 142
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_03",
+            "yards": 490,
+            "meters": 448
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_04",
+            "yards": 436,
+            "meters": 399
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_05",
+            "yards": 163,
+            "meters": 149
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_06",
+            "yards": 537,
+            "meters": 491
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_07",
+            "yards": 298,
+            "meters": 272
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_08",
+            "yards": 189,
+            "meters": 173
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_09",
+            "yards": 533,
+            "meters": 487
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_10",
+            "yards": 405,
+            "meters": 370
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_11",
+            "yards": 528,
+            "meters": 483
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_12",
+            "yards": 169,
+            "meters": 155
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_13",
+            "yards": 449,
+            "meters": 411
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_14",
+            "yards": 290,
+            "meters": 265
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_15",
+            "yards": 479,
+            "meters": 438
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_16",
+            "yards": 416,
+            "meters": 380
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_17",
+            "yards": 152,
+            "meters": 139
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_18",
+            "yards": 416,
+            "meters": 380
+          }
+        ]
+      },
+      {
+        "uuid": "TEE_QAS_BHS_ALBANY_GOLF_CLUB_BLUE",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_BLUE",
+        "type": "BLUE",
+        "displayName": "Bleu",
+        "courseRating": 69.8,
+        "slope": 126,
+        "ratings": [
+          {
+            "playerCategory": "MEN",
+            "courseRating": 69.8,
+            "slopeRating": 126,
+            "ratingPar": 72
+          },
+          {
+            "playerCategory": "WOMEN",
+            "courseRating": 74,
+            "slopeRating": 130,
+            "ratingPar": 72
+          }
+        ],
+        "totalYards": 6043,
+        "totalMeters": 5526,
+        "distances": [
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_01",
+            "yards": 376,
+            "meters": 344
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_02",
+            "yards": 143,
+            "meters": 131
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_03",
+            "yards": 479,
+            "meters": 438
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_04",
+            "yards": 406,
+            "meters": 371
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_05",
+            "yards": 150,
+            "meters": 137
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_06",
+            "yards": 464,
+            "meters": 424
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_07",
+            "yards": 275,
+            "meters": 251
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_08",
+            "yards": 174,
+            "meters": 159
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_09",
+            "yards": 502,
+            "meters": 459
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_10",
+            "yards": 366,
+            "meters": 335
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_11",
+            "yards": 503,
+            "meters": 460
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_12",
+            "yards": 149,
+            "meters": 136
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_13",
+            "yards": 408,
+            "meters": 373
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_14",
+            "yards": 278,
+            "meters": 254
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_15",
+            "yards": 452,
+            "meters": 413
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_16",
+            "yards": 400,
+            "meters": 366
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_17",
+            "yards": 139,
+            "meters": 127
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_18",
+            "yards": 379,
+            "meters": 347
+          }
+        ]
+      },
+      {
+        "uuid": "TEE_QAS_BHS_ALBANY_GOLF_CLUB_PINK",
+        "code": "QAS_BHS_ALBANY_GOLF_CLUB_PINK",
+        "type": "PINK",
+        "displayName": "Rose",
+        "courseRating": 69.3,
+        "slope": 119,
+        "ratings": [
+          {
+            "playerCategory": "MEN",
+            "courseRating": 69.3,
+            "slopeRating": 119,
+            "ratingPar": 72
+          },
+          {
+            "playerCategory": "WOMEN",
+            "courseRating": 71.4,
+            "slopeRating": 126,
+            "ratingPar": 72
+          }
+        ],
+        "totalYards": 5341,
+        "totalMeters": 4884,
+        "distances": [
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_01",
+            "yards": 322,
+            "meters": 294
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_02",
+            "yards": 125,
+            "meters": 114
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_03",
+            "yards": 444,
+            "meters": 406
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_04",
+            "yards": 335,
+            "meters": 306
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_05",
+            "yards": 125,
+            "meters": 114
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_06",
+            "yards": 418,
+            "meters": 382
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_07",
+            "yards": 247,
+            "meters": 226
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_08",
+            "yards": 144,
+            "meters": 132
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_09",
+            "yards": 461,
+            "meters": 422
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_10",
+            "yards": 329,
+            "meters": 301
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_11",
+            "yards": 450,
+            "meters": 411
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_12",
+            "yards": 137,
+            "meters": 125
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_13",
+            "yards": 361,
+            "meters": 330
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_14",
+            "yards": 246,
+            "meters": 225
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_15",
+            "yards": 410,
+            "meters": 375
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_16",
+            "yards": 349,
+            "meters": 319
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_17",
+            "yards": 100,
+            "meters": 91
+          },
+          {
+            "holeCode": "QAS_BHS_ALBANY_GOLF_CLUB_18",
+            "yards": 338,
+            "meters": 309
+          }
+        ]
+      }
+    ],
+    "dataNote": "Distances vérifiées sur la carte fournie, dont 338 yards au trou 18 Rose. Les cotations supplémentaires issues de GolfCore et les lignes de cotation pâles sur la photo restent à confirmer. Le départ Noir ne comporte que la cotation Hommes publiée par GolfCore."
+  }
+}
 
